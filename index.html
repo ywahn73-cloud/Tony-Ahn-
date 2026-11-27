@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안영원 · Tony Ahn | (주)덕인 Duk-In</title>
+<meta name="description" content="안영원(Tony Ahn) — (주)덕인 대표이사. 개인 프로필과 회사 소개 페이지로 들어가는 안내 페이지.">
+<meta name="theme-color" content="#0e1a24">
+<meta property="og:type" content="website">
+<meta property="og:title" content="안영원 · Tony Ahn | (주)덕인 Duk-In">
+<meta property="og:description" content="개인 프로필과 회사 업무용 페이지로 들어가는 안내 페이지입니다.">
+<link rel="icon" href="assets/dukin-logo.png">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css');
+:root{
+  --ink:#0e1a24;--ink-2:#16242f;--brand:#1c80c1;--brand-deep:#0f5c8f;
+  --paper:#fff;--bg:#f5f8fb;--muted:#5d6f7d;--muted-2:#8296a4;--line:#e2e9ef;
+  --line-dark:rgba(255,255,255,.14);--radius:22px;--wrap:1180px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic","Noto Sans KR",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.65;letter-spacing:-.01em;word-break:keep-all}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.16;letter-spacing:-.035em;margin:0}
+p{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 28px}
+
+.top{position:relative;overflow:hidden;background:var(--ink);color:#fff;padding:26px 0 84px}
+.top::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(900px 420px at 78% -10%,rgba(28,128,193,.55),transparent 65%),
+             radial-gradient(700px 380px at 6% 110%,rgba(28,128,193,.22),transparent 70%);}
+.top::after{content:"";position:absolute;inset:0;opacity:.35;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(circle at 50% 40%,#000 30%,transparent 78%);}
+.top .wrap{position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:14px;height:44px}
+.brand img{height:22px;width:auto}
+.brand-div{width:1px;height:18px;background:var(--line-dark)}
+.brand-name{font-weight:700;font-size:15px;letter-spacing:-.02em;white-space:nowrap}
+.brand-name em{font-style:normal;color:#9db2c1;font-weight:500;font-size:13px;margin-left:6px}
+.eyebrow{position:relative;display:block;padding-left:36px;font-size:12.5px;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:#9fc9e6;margin:64px 0 22px}
+.eyebrow::before{content:"";position:absolute;left:0;top:.95em;width:26px;height:1px;background:currentColor;opacity:.7}
+.top h1{font-size:clamp(30px,4.4vw,54px);font-weight:800;letter-spacing:-.04em;max-width:20ch}
+.top h1 b{color:#8ecbf0}
+.lead{margin-top:18px;color:#b9cbd8;font-size:15.5px;max-width:52ch}
+.slogan{display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.badge{font-size:12px;font-weight:700;letter-spacing:.02em;color:#cfe4f2;border:1px solid var(--line-dark);
+  padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.04)}
+
+.cards{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:-46px;padding-bottom:40px}
+.card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:34px 32px 30px;box-shadow:0 18px 40px -24px rgba(14,26,36,.35);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-4px);border-color:#c9dceb;box-shadow:0 28px 54px -28px rgba(14,26,36,.45)}
+.card .kicker{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-deep)}
+.card h2{font-size:clamp(22px,2.4vw,28px);font-weight:800;margin:14px 0 10px}
+.card p{color:var(--muted);font-size:14.5px;max-width:44ch}
+.card .tags{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0 0}
+.card .tags span{font-size:11.5px;font-weight:700;color:#4b6474;background:#eef4f9;border-radius:999px;padding:6px 11px}
+.card .go{display:inline-flex;align-items:center;gap:8px;margin-top:26px;font-size:14.5px;font-weight:800;color:var(--brand-deep)}
+.card .go svg{transition:transform .22s ease}
+.card:hover .go svg{transform:translateX(4px)}
+.card.business{background:var(--ink);border-color:var(--ink);color:#fff}
+.card.business .kicker{color:#8ecbf0}
+.card.business p{color:#b9cbd8}
+.card.business .tags span{background:rgba(255,255,255,.07);color:#cfe4f2}
+.card.business .go{color:#8ecbf0}
+
+footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--muted-2);font-size:13px}
+.foot{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+.foot a{color:var(--muted);font-weight:600}
+.foot a:hover{color:var(--brand-deep)}
+@media (max-width:860px){
+  .cards{grid-template-columns:1fr;margin-top:-32px}
+  .eyebrow{margin-top:44px}
+  .top{padding-bottom:64px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <img src="assets/dukin-logo-white.png" alt="(주)덕인 Duk-In">
+      <span class="brand-div"></span>
+      <span class="brand-name">안영원 <em>Tony Ahn</em></span>
+    </div>
+    <span class="eyebrow">Vision 2040</span>
+    <h1>두 개의 페이지로<br>들어오세요 — <b>개인 프로필</b>과 <b>회사 업무</b></h1>
+    <p class="lead">(주)덕인 대표이사 안영원입니다. 보시려는 쪽을 골라 주세요.</p>
+    <div class="slogan">
+      <span class="badge">2040년까지 공장 20개</span>
+      <span class="badge">수출국가 40개</span>
+      <span class="badge">정형외과 고정재 · 1974년부터</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="cards">
+    <a class="card personal" href="personal/index.html">
+      <span class="kicker">Personal</span>
+      <h2>개인 프로필</h2>
+      <p>안영원 · Tony Ahn의 약력과 리더십, 비전 2040, 그리고 dukin.com · classkin.co.kr 링크를 한눈에.</p>
+      <div class="tags"><span>약력</span><span>비전 2040</span><span>링크</span><span>연락</span></div>
+      <span class="go">개인 프로필 보기
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+    <a class="card business" href="business/index.html">
+      <span class="kicker">Business</span>
+      <h2>회사 업무용</h2>
+      <p>(주)덕인 소개 — 1974년 국내 최초 석고붕대 제조, 석고붕대·합성캐스트·부목·브레이스를 20여 개국에 수출하는 정형외과 고정재 전문기업.</p>
+      <div class="tags"><span>회사 소개</span><span>제품</span><span>품질</span><span>수출·문의</span></div>
+      <span class="go">회사 페이지 보기
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© (주)덕인 Duk-In Co., Ltd. · 안영원 Tony Ahn</span>
+    <span>
+      <a href="http://www.dukin.com" target="_blank" rel="noopener">dukin.com</a> ·
+      <a href="https://classkin.co.kr" target="_blank" rel="noopener">classkin.co.kr</a> ·
+      <a href="mailto:tony@dukin.com">tony@dukin.com</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

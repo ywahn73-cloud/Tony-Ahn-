@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js-anim');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안영원 · Tony Ahn — 2040</title>
+<meta name="description" content="안영원(Tony Ahn), (주)⁠덕인 대표이사. 2040년까지 공장 20개, 수출국가 40개 — 실행으로 증명하는 글로벌 확장 비전.">
+<meta name="theme-color" content="#0e1a24">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="안영원 · Tony Ahn — 2040">
+<meta property="og:description" content="2040년까지 공장 20개, 수출국가 40개. (주)⁠덕인 대표이사 안영원의 비전과 리더십.">
+<link rel="icon" href="../assets/dukin-logo.png">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css');
+
+:root{
+  --ink:#0e1a24;
+  --ink-2:#16242f;
+  --ink-3:#213543;
+  --brand:#1c80c1;
+  --brand-deep:#0f5c8f;
+  --brand-soft:#e9f3fa;
+  --paper:#ffffff;
+  --bg:#f5f8fb;
+  --muted:#5d6f7d;
+  --muted-2:#8296a4;
+  --line:#e2e9ef;
+  --line-dark:rgba(255,255,255,.14);
+  --radius:22px;
+  --shadow:0 18px 40px -24px rgba(14,26,36,.35);
+  --wrap:1180px;
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic","Noto Sans KR",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);
+  -webkit-font-smoothing:antialiased;line-height:1.65;letter-spacing:-.01em;
+  word-break:keep-all;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.15;letter-spacing:-.035em;margin:0}
+p{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.ko,.en{display:revert}
+html[data-lang="ko"] .en{display:none!important}
+html[data-lang="en"] .ko{display:none!important}
+html[data-lang="en"] body{letter-spacing:0}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;background:#fff;padding:10px 16px;border-radius:10px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(245,248,251,.82);
+  backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid transparent;
+  transition:border-color .3s ease,background .3s ease,box-shadow .3s ease;
+}
+.site-header.scrolled{border-bottom-color:var(--line);background:rgba(255,255,255,.9);box-shadow:0 8px 24px -20px rgba(14,26,36,.45)}
+.header-inner{display:flex;align-items:center;gap:26px;height:72px}
+.brand{display:flex;align-items:center;gap:14px;flex-shrink:0}
+.brand img{height:22px;width:auto}
+.brand-div{width:1px;height:18px;background:var(--line)}
+.brand-name{font-weight:700;font-size:15px;letter-spacing:-.02em;white-space:nowrap}
+.brand-name em{font-style:normal;color:var(--muted);font-weight:500;font-size:13px;margin-left:6px}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:14.5px;font-weight:600;color:var(--muted)}
+.nav a{position:relative;padding:6px 0;transition:color .2s ease}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--brand);border-radius:2px;transition:right .25s ease}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after{right:0}
+.lang{display:flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.lang button{
+  border:0;background:transparent;font:inherit;font-size:12.5px;font-weight:700;letter-spacing:.04em;
+  color:var(--muted-2);padding:6px 12px;border-radius:999px;cursor:pointer;transition:.2s ease;
+}
+.lang button.on{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--ink);color:#fff;padding:86px 0 0}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(900px 420px at 78% -10%,rgba(28,128,193,.55),transparent 65%),
+    radial-gradient(700px 380px at 6% 110%,rgba(28,128,193,.22),transparent 70%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;opacity:.35;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(circle at 50% 40%,#000 30%,transparent 78%);
+}
+.hero .wrap{position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:end;padding-bottom:64px}
+.eyebrow{
+  position:relative;display:block;padding-left:36px;font-size:12.5px;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:#9fc9e6;margin-bottom:26px;
+}
+.eyebrow::before{content:"";position:absolute;left:0;top:.95em;width:26px;height:1px;background:currentColor;opacity:.7}
+.hero h1{margin:0 0 22px}
+.hero h1 .num{
+  display:block;font-size:clamp(96px,19vw,232px);line-height:.82;font-weight:800;letter-spacing:-.055em;
+  background:linear-gradient(180deg,#fff 20%,#8dbdd9 130%);-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.slogan{font-size:clamp(21px,2.6vw,31px);font-weight:700;letter-spacing:-.03em;line-height:1.35;color:#fff;max-width:24ch}
+.slogan b{color:#8ecbf0;font-weight:800}
+.lead{margin-top:20px;color:#b9cbd8;font-size:15.5px;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;font-size:14.5px;font-weight:700;
+  border:1px solid transparent;transition:transform .2s ease,background .2s ease,border-color .2s ease,color .2s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:#fff;color:var(--ink)}
+.btn-primary:hover{background:#eaf5fc}
+.btn-ghost{border-color:var(--line-dark);color:#dfeaf2}
+.btn-ghost:hover{border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.06)}
+.portrait{position:relative}
+.portrait figure{margin:0;background:#fff;padding:12px 12px 0;border-radius:26px;box-shadow:0 40px 80px -40px rgba(0,0,0,.7);transform:rotate(-1.2deg)}
+.portrait img{border-radius:18px;width:100%;height:auto}
+.portrait figcaption{padding:14px 6px 16px;color:var(--ink)}
+.portrait .pname{font-weight:800;font-size:15.5px;letter-spacing:-.02em}
+.portrait .prole{font-size:12.5px;color:var(--muted);margin-top:2px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.badge{font-size:11.5px;font-weight:700;letter-spacing:.02em;color:#cfe4f2;border:1px solid var(--line-dark);padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.04)}
+
+/* stat bar */
+.statbar{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+  border-top:1px solid var(--line-dark);
+}
+.stat{padding:26px 8px 30px;border-right:1px solid var(--line-dark)}
+.stat:last-child{border-right:0}
+.stat .k{font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.04em;color:#fff}
+.stat .k span{font-size:.55em;font-weight:700;color:#8ecbf0;margin-left:2px}
+.stat .l{font-size:12.5px;color:#9db2c1;margin-top:4px;letter-spacing:.01em}
+
+/* sections */
+section.block{padding:96px 0}
+.sec-head{max-width:860px;margin-bottom:44px}
+.sec-label{
+  display:flex;align-items:center;gap:10px;font-size:11.5px;font-weight:800;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--brand);margin-bottom:14px;
+}
+.sec-label::before{content:"";width:22px;height:1px;background:currentColor;opacity:.55}
+.sec-title{font-size:clamp(26px,3.4vw,40px);font-weight:800;letter-spacing:-.04em;max-width:22ch}
+.sec-desc{margin-top:14px;color:var(--muted);font-size:15.5px;max-width:56ch}
+
+/* about */
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
+.prose p{font-size:16.5px;color:#33454f;margin-bottom:18px;line-height:1.8}
+.prose p:last-child{margin-bottom:0}
+.prose strong{color:var(--ink);font-weight:700}
+.quote-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px;box-shadow:var(--shadow);
+}
+.quote-card .mark{font-family:Georgia,"Times New Roman",serif;font-size:52px;line-height:.7;color:var(--brand);font-weight:400;opacity:.55}
+.quote-card blockquote{margin:14px 0 18px;font-size:19px;font-weight:700;line-height:1.55;letter-spacing:-.03em;color:var(--ink)}
+.quote-card cite{font-style:normal;font-size:13px;color:var(--muted)}
+.fact-list{margin-top:26px;display:grid;gap:12px}
+.fact{display:flex;gap:14px;align-items:baseline;font-size:14.5px}
+.fact b{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--brand);min-width:74px;font-weight:800}
+.fact span{color:#3c4f5b}
+
+/* vision */
+.vision{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.vision::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(760px 400px at 85% 0%,rgba(28,128,193,.4),transparent 62%);
+}
+.vision .wrap{position:relative;z-index:2}
+.vision .sec-label{color:#8ecbf0}
+.vision .sec-title{color:#fff}
+.vision .sec-desc{color:#a9bdcb}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px}
+.goal{
+  border:1px solid var(--line-dark);border-radius:var(--radius);padding:34px;background:rgba(255,255,255,.035);
+  backdrop-filter:blur(6px);transition:border-color .25s ease,transform .25s ease;
+}
+.goal:hover{border-color:rgba(142,203,240,.5);transform:translateY(-3px)}
+.goal .n{font-size:clamp(64px,8vw,104px);font-weight:800;line-height:.85;letter-spacing:-.055em;color:#fff}
+.goal .n i{font-style:normal;font-size:.3em;font-weight:700;color:#8ecbf0;margin-left:6px;letter-spacing:0}
+.goal .t{font-size:17px;font-weight:700;margin-top:16px;letter-spacing:-.02em}
+.goal .d{font-size:13.5px;color:#a3b8c7;margin-top:8px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.pillar{padding:28px 26px;border-radius:18px;border:1px solid var(--line-dark);background:rgba(255,255,255,.02)}
+.pillar .idx{font-size:12px;font-weight:800;letter-spacing:.14em;color:#8ecbf0}
+.pillar h3{font-size:17.5px;margin:14px 0 8px;color:#fff;letter-spacing:-.025em}
+.pillar p{font-size:13.5px;color:#a3b8c7;line-height:1.65}
+.vision-quote{
+  margin-top:56px;padding-top:40px;border-top:1px solid var(--line-dark);
+  display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;
+}
+.vision-quote p{font-size:clamp(20px,2.4vw,27px);font-weight:700;line-height:1.5;letter-spacing:-.03em;max-width:26ch}
+.vision-quote small{display:block;margin-top:14px;font-size:12.5px;font-weight:500;color:#8ba3b3;letter-spacing:0}
+.vision-quote .stamp{font-size:96px;font-weight:800;letter-spacing:-.06em;color:rgba(255,255,255,.07);line-height:1}
+
+/* career */
+.timeline{position:relative;margin:0;padding:0;list-style:none;border-left:1px solid var(--line);margin-left:8px}
+.timeline li{position:relative;padding:0 0 34px 34px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);box-shadow:0 0 0 4px var(--bg);
+}
+.timeline .when{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--brand)}
+.timeline h3{font-size:19px;font-weight:800;margin:6px 0 6px;letter-spacing:-.03em}
+.timeline p{font-size:14.5px;color:var(--muted);max-width:52ch}
+.career-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px}
+.career-aside .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.career-aside .card h3{font-size:15px;font-weight:800;letter-spacing:-.02em;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);border:1px solid #d3e7f5}
+
+/* links */
+.links-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.link-card{
+  display:flex;flex-direction:column;gap:14px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px;min-height:216px;position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.link-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfe0ec}
+.link-card .tag{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brand)}
+.link-card h3{font-size:20px;font-weight:800;letter-spacing:-.03em}
+.link-card p{font-size:14px;color:var(--muted);line-height:1.65}
+.link-card .go{
+  margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--ink);
+}
+.link-card .go svg{transition:transform .25s ease}
+.link-card:hover .go svg{transform:translate(3px,-3px)}
+.link-card.highlight{background:var(--ink);border-color:var(--ink);color:#fff}
+.link-card.highlight .tag{color:#8ecbf0}
+.link-card.highlight p{color:#a9bdcb}
+.link-card.highlight .go{color:#fff}
+
+/* contact */
+.contact{background:#fff;border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:8px}
+.contact-card{border:1px solid var(--line);border-radius:var(--radius);padding:30px;background:var(--bg)}
+.contact-card .tag{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brand)}
+.contact-card h3{font-size:18px;font-weight:800;margin:12px 0 10px;letter-spacing:-.03em}
+.contact-card p{font-size:14.5px;color:var(--muted);line-height:1.7}
+.contact-card a.inline{color:var(--ink);font-weight:600;border-bottom:1px solid #c9d8e3;transition:border-color .2s}
+.contact-card a.inline:hover{border-color:var(--brand);color:var(--brand-deep)}
+.contact-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--ink-2)}
+.btn-line{border-color:#cfdde7;color:var(--ink);background:#fff}
+.btn-line:hover{border-color:var(--brand);color:var(--brand-deep)}
+
+/* footer */
+.site-footer{background:var(--ink);color:#9db2c1;padding:56px 0 40px}
+.footer-top{display:flex;justify-content:space-between;gap:32px;align-items:flex-start;flex-wrap:wrap}
+.footer-brand img{height:24px;width:auto;opacity:.95}
+.footer-brand p{font-size:13.5px;margin-top:14px;max-width:34ch;line-height:1.7}
+.footer-nav{display:flex;gap:24px;font-size:13.5px;font-weight:600}
+.footer-nav a:hover{color:#fff}
+.footer-bottom{margin-top:40px;padding-top:22px;border-top:1px solid var(--line-dark);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#7f95a5}
+
+/* reveal */
+html.js-anim .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+html.js-anim .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html.js-anim .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+  .btn:hover,.link-card:hover,.goal:hover{transform:none}
+}
+
+/* responsive */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:44px;align-items:start}
+  .portrait{max-width:340px}
+  .about,.career-wrap,.contact-grid{grid-template-columns:1fr;gap:36px}
+  .links-grid{grid-template-columns:1fr}
+  .pillars{grid-template-columns:1fr}
+  .statbar{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line-dark)}
+}
+@media (max-width:720px){
+  .header-inner{height:auto;flex-wrap:wrap;gap:10px;padding:10px 0 0}
+  .brand-div,.brand-name em{display:none}
+  .nav{display:flex;order:3;width:100%;margin:0;gap:18px;padding:0 0 10px;font-size:13px;overflow-x:auto;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .lang{margin-left:auto}
+  section.block{padding:68px 0}
+  .hero{padding-top:56px}
+  .goals{grid-template-columns:1fr}
+  .vision-quote{grid-template-columns:1fr;gap:12px}
+  .vision-quote .stamp{display:none}
+  .wrap{padding:0 20px}
+  .quote-card,.link-card,.contact-card,.goal{padding:24px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="DUK-IN · 안영원">
+      <img src="../assets/dukin-logo.png" alt="DUK-IN">
+      <span class="brand-div" aria-hidden="true"></span>
+      <span class="brand-name">안영원 <em>Tony Ahn</em></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#about"><span class="ko">소개</span><span class="en">About</span></a>
+      <a href="#vision">2040</a>
+      <a href="#career"><span class="ko">경력·활동</span><span class="en">Career</span></a>
+      <a href="#links"><span class="ko">링크</span><span class="en">Links</span></a>
+      <a href="#contact"><span class="ko">연락처</span><span class="en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / 언어">
+      <button type="button" data-setlang="ko" class="on" aria-pressed="true">KO</button>
+      <button type="button" data-setlang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="ko">대표이사 · (주)⁠덕인</span><span class="en">CEO · Duk-In Co., Ltd.</span></p>
+          <h1><span class="num">2040</span></h1>
+          <p class="slogan ko">2040년까지, <b>공장 20개</b>·<b>수출국가 40개</b></p>
+          <p class="slogan en">Twenty factories. Forty countries. <b>By 2040.</b></p>
+          <p class="lead ko">1974년 국내 최초 석고붕대로 시작한 회사를, 세계 시장의 기준을 만드는 기업으로. 숫자로 약속하고 실행으로 증명하는 성장 전략을 이야기합니다.</p>
+          <p class="lead en">From Korea’s first plaster bandage in 1974 to a company that sets the standard in global markets — a growth strategy promised in numbers and proven by execution.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#vision">
+              <span class="ko">2040 비전 보기</span><span class="en">See the 2040 vision</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#contact"><span class="ko">연락하기</span><span class="en">Get in touch</span></a>
+          </div>
+        </div>
+        <div class="portrait">
+          <figure>
+            <img src="../assets/ceo-ahn.jpg" alt="안영원 대표이사 프로필 사진" width="349" height="448">
+            <figcaption>
+              <div class="pname">안영원 <span style="color:#8296a4;font-weight:600">Tony Ahn</span></div>
+              <div class="prole ko">(주)⁠덕인 대표이사 · 의료기기 제조·수출</div>
+              <div class="prole en">CEO, Duk-In Co., Ltd. · Medical devices</div>
+            </figcaption>
+          </figure>
+          <div class="badges">
+            <span class="badge ko">KOTRA 경기비즈니스클럽 회장</span>
+            <span class="badge en">Chair, KOTRA Gyeonggi Business Club</span>
+            <span class="badge">ICTC <span class="ko">부이사장</span><span class="en">Vice Chairman</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="statbar">
+        <div class="stat">
+          <div class="k">1974</div>
+          <div class="l ko">국내 최초 석고붕대 제조</div>
+          <div class="l en">Korea’s first plaster bandage</div>
+        </div>
+        <div class="stat">
+          <div class="k">20<span>+</span></div>
+          <div class="l ko">수출 국가</div>
+          <div class="l en">Export markets</div>
+        </div>
+        <div class="stat">
+          <div class="k">50<span>+</span></div>
+          <div class="l ko">년의 제조 업력</div>
+          <div class="l en">Years of manufacturing</div>
+        </div>
+        <div class="stat">
+          <div class="k">Full<span>&nbsp;line-up</span></div>
+          <div class="l ko">부목 전 품목 라인업</div>
+          <div class="l en">Complete splint portfolio</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-label ko">소개</div>
+        <div class="sec-label en">About</div>
+        <div>
+          <h2 class="sec-title ko">정밀함을 만들고,<br>시장을 넓혀 왔습니다.</h2>
+          <h2 class="sec-title en">Built on precision.<br>Grown by market.</h2>
+          <p class="sec-desc ko">공학도에서 영업인으로, 다시 제조업의 대표로. 현장에서 익힌 실행력이 지금의 (주)⁠덕인을 만든 바탕입니다.</p>
+          <p class="sec-desc en">From engineering student to sales leader to manufacturer — the discipline learned in the field is what built Duk-In.</p>
+        </div>
+      </div>
+      <div class="about">
+        <div class="prose reveal">
+          <p class="ko">화학공학을 전공하고 ROTC 장교로 복무한 뒤, 두산 전자BG 영업팀장을 거쳐 의료기기 산업으로 들어왔습니다. 지금은 정형외과용 외부 고정재(석고붕대·합성캐스트·부목·브레이스)를 만드는 <strong>(주)⁠덕인의 대표이사</strong>로, 1974년부터 이어온 제조 역량을 세계 시장으로 넓히고 있습니다.</p>
+          <p class="ko">덕인은 국내 최초로 석고붕대를 제조한 회사이자, 세계적으로도 드문 <strong>부목 전 품목 라인업</strong>을 갖춘 기업입니다. 미국·일본·인도·베트남·태국·대만·쿠웨이트·사우디아라비아 등 20여 개국에 제품이 나가고, 국내 주요 대학병원과 응급의료기관에서도 쓰입니다.</p>
+          <p class="ko">기업 가치보다 <strong>실행 전략</strong>을 앞세웁니다. 2040년까지 해외 법인·공장 20개, 40개국 이상 파트너십 — 이것이 ‘비전 2040’입니다. 지난 50년이 정형외과 제품에 집중한 성장기였다면, 다음 50년은 스킨케어(CLASSKIN)·줄기세포·치료관광 같은 저속노화 연관 산업으로 확장하는 시기가 될 것입니다.</p>
+          <p class="en">With a background in chemical engineering, a commission as an ROTC officer, and years leading sales at Doosan’s electronics BG, I moved into medical devices. Today I serve as <strong>CEO of Duk-In Co., Ltd.</strong>, maker of orthopedic external fixation — plaster bandages, synthetic casts, splints and braces — carrying half a century of manufacturing into global markets.</p>
+          <p class="en">Duk-In produced Korea’s first plaster bandage in 1974 and today holds one of the world’s few <strong>complete splint line-ups</strong>. Its products reach more than 20 countries, including the United States, Japan, India, Vietnam, Thailand, Taiwan, Kuwait and Saudi Arabia, and are used across Korea’s major university hospitals and emergency centers.</p>
+          <p class="en">I put <strong>execution</strong> before abstractions. By 2040, twenty overseas corporations and plants, and partnerships in more than forty countries — that is Vision 2040. The last fifty years were a growth phase focused on orthopedic products; the next fifty will extend into slow-aging industries such as skincare (CLASSKIN), stem cells and medical tourism.</p>
+        </div>
+        <aside class="reveal">
+          <div class="quote-card">
+            <div class="mark" aria-hidden="true">“</div>
+            <blockquote class="ko">우리는 추상적인 기업 가치보다 구체적인 실행 전략에 집중한다.</blockquote>
+            <blockquote class="en">We focus on concrete execution strategies rather than abstract corporate values.</blockquote>
+            <cite class="ko">— 2025년 언론 인터뷰에서</cite>
+            <cite class="en">— From a 2025 press interview</cite>
+            <div class="fact-list">
+              <div class="fact"><b class="ko">전공</b><b class="en">Study</b><span class="ko">화학공학</span><span class="en">Chemical engineering</span></div>
+              <div class="fact"><b class="ko">현장</b><b class="en">Field</b><span class="ko">ROTC 장교 · 두산 전자BG 영업팀장</span><span class="en">ROTC officer · Sales lead, Doosan Electronics BG</span></div>
+              <div class="fact"><b class="ko">업(業)</b><b class="en">Craft</b><span class="ko">정형외과용 고정재 제조·수출</span><span class="en">Orthopedic fixation, made and exported</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="block vision" id="vision">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-label">Vision 2040</div>
+        <div>
+          <h2 class="sec-title ko">숫자로 약속하는 다음 20년</h2>
+          <h2 class="sec-title en">The next twenty years, promised in numbers</h2>
+          <p class="sec-desc ko">일본 수출 기반을 단단히 하고, 인도 합자공장을 축으로, 글로벌 파트너십을 넓혀 갑니다.</p>
+          <p class="sec-desc en">Deepening our Japanese export base, building around the Indian joint-venture plant, and widening global partnerships.</p>
+        </div>
+      </div>
+      <div class="goals">
+        <div class="goal reveal">
+          <div class="n">20<i class="ko">개</i><i class="en">plants</i></div>
+          <div class="t ko">해외 법인·공장</div>
+          <div class="t en">Overseas corporations &amp; plants</div>
+          <div class="d ko">생산과 물류 거점을 함께 세워 공급 안정성과 리드타임을 확보합니다.</div>
+          <div class="d en">Production and logistics hubs together, securing supply stability and lead time.</div>
+        </div>
+        <div class="goal reveal">
+          <div class="n">40<i class="ko">개국</i><i class="en">countries</i></div>
+          <div class="t ko">수출·파트너십 국가</div>
+          <div class="t en">Export &amp; partner markets</div>
+          <div class="d ko">지역별 파트너와 함께 인증·규제에 맞춘 제품으로 시장을 넓힙니다.</div>
+          <div class="d en">Market-by-market partners, with products built for local certification and regulation.</div>
+        </div>
+      </div>
+      <div class="pillars">
+        <article class="pillar reveal">
+          <div class="idx">01</div>
+          <h3 class="ko">일본 수출 기반</h3>
+          <h3 class="en">Japan as a core base</h3>
+          <p class="ko">오랜 수출 경험과 품질 신뢰를 바탕으로 일본 시장을 안정적인 성장 기반으로 삼습니다.</p>
+          <p class="en">Long export experience and proven quality make Japan a stable growth base.</p>
+        </article>
+        <article class="pillar reveal">
+          <div class="idx">02</div>
+          <h3 class="ko">인도 합자공장</h3>
+          <h3 class="en">India joint-venture plant</h3>
+          <p class="ko">현지 생산으로 가격·납기 경쟁력을 확보하고 남아시아 시장의 교두보로 삼습니다.</p>
+          <p class="en">Local production for cost and lead-time competitiveness, and a gateway to South Asia.</p>
+        </article>
+        <article class="pillar reveal">
+          <div class="idx">03</div>
+          <h3 class="ko">글로벌 파트너십</h3>
+          <h3 class="en">Global partnerships</h3>
+          <p class="ko">40개국 파트너 네트워크와 함께 인증·유통·공급망을 현지화합니다.</p>
+          <p class="en">A partner network across forty countries, localizing certification, distribution and supply.</p>
+        </article>
+      </div>
+      <div class="vision-quote reveal">
+        <div>
+          <p class="ko">지금까지의 50년이 정형외과 제품에 집중된 성장기였다면, 앞으로의 50년은 저속노화 연관 산업으로 확장기로 만들어가겠습니다.</p>
+          <p class="en">If the last fifty years were a growth phase focused on orthopedics, the next fifty will be an expansion into slow-aging industries.</p>
+          <small class="ko">안영원 · 2025년 언론 인터뷰</small>
+          <small class="en">Tony Ahn · 2025 press interview</small>
+        </div>
+        <div class="stamp" aria-hidden="true">2040</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="career">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-label ko">경력·활동</div>
+        <div class="sec-label en">Career</div>
+        <div>
+          <h2 class="sec-title ko">회사 안에서, 산업 밖에서도.</h2>
+          <h2 class="sec-title en">Inside the company, and beyond it.</h2>
+          <p class="sec-desc ko">중소기업의 해외 진출을 돕는 자리에서도 같은 일을 하고 있습니다.</p>
+          <p class="sec-desc en">The same work continues in roles that help smaller companies reach global markets.</p>
+        </div>
+      </div>
+      <div class="career-wrap">
+        <div class="career-aside reveal">
+          <div class="card">
+            <h3 class="ko">한눈에 보기</h3>
+            <h3 class="en">At a glance</h3>
+            <div class="chips">
+              <span class="chip ko">의료기기 제조·수출</span><span class="chip en">Medical devices</span>
+              <span class="chip ko">정형외과 고정재</span><span class="chip en">Orthopedic fixation</span>
+              <span class="chip ko">수출 20여 개국</span><span class="chip en">20+ export markets</span>
+              <span class="chip">ISO 13485 · 9001 · 14001</span>
+              <span class="chip">CE MDR · US FDA</span>
+              <span class="chip ko">스마트공장</span><span class="chip en">Smart factory</span>
+              <span class="chip ko">중소기업 수출 협력</span><span class="chip en">SME export cooperation</span>
+            </div>
+          </div>
+        </div>
+        <ol class="timeline reveal">
+          <li>
+            <div class="when ko">현재</div><div class="when en">Present</div>
+            <h3 class="ko">(주)⁠덕인 대표이사</h3>
+            <h3 class="en">CEO, Duk-In Co., Ltd.</h3>
+            <p class="ko">1974년 설립, 국내 최초 석고붕대 제조. 석고붕대·합성캐스트·부목·브레이스 등 정형외과 고정재 전 품목을 제조·수출합니다.</p>
+            <p class="en">Founded in 1974 with Korea’s first plaster bandage; now manufacturing and exporting a complete orthopedic fixation range.</p>
+          </li>
+          <li>
+            <div class="when ko">현재</div><div class="when en">Present</div>
+            <h3 class="ko">KOTRA 경기비즈니스클럽 회장</h3>
+            <h3 class="en">Chairman, KOTRA Gyeonggi Business Club</h3>
+            <p class="ko">100여 개 중소기업과의 수출 협력을 이끌며 경기 지역 기업의 해외 진출을 돕고 있습니다.</p>
+            <p class="en">Leading export cooperation among around 100 SMEs and supporting Gyeonggi companies entering overseas markets.</p>
+          </li>
+          <li>
+            <div class="when ko">현재</div><div class="when en">Present</div>
+            <h3 class="ko">국제관세무역자문센터(ICTC) 부이사장</h3>
+            <h3 class="en">Vice Chairman, International Customs &amp; Trade Center (ICTC)</h3>
+            <p class="ko">한국·미국·중국·브라질·동남아 등에서 활동하는 80여 명의 전문가와 함께 글로벌 진출 자문과 정책 제언을 합니다.</p>
+            <p class="en">Working with some 80 experts across Korea, the US, China, Brazil and Southeast Asia on global expansion advice and policy input.</p>
+          </li>
+          <li>
+            <div class="when ko">이전</div><div class="when en">Earlier</div>
+            <h3 class="ko">두산 전자BG 영업팀장</h3>
+            <h3 class="en">Sales Team Leader, Doosan Electronics BG</h3>
+            <p class="ko">화학공학 전공, ROTC 장교 복무 후 산업 현장에서 영업과 시장 개발을 익혔습니다.</p>
+            <p class="en">After studying chemical engineering and serving as an ROTC officer, learned sales and market development in industry.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="links" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-label ko">링크</div>
+        <div class="sec-label en">Links</div>
+        <div>
+          <h2 class="sec-title ko">더 자세한 이야기는 여기에서.</h2>
+          <h2 class="sec-title en">The full story lives here.</h2>
+        </div>
+      </div>
+      <div class="links-grid">
+        <a class="link-card reveal" href="http://www.dukin.com" target="_blank" rel="noopener">
+          <span class="tag">Corporate</span>
+          <h3>dukin.com</h3>
+          <p class="ko">(주)⁠덕인 공식 홈페이지. 회사 소개, 제품 라인업, 인증, 전자카탈로그와 문의.</p>
+          <p class="en">The official Duk-In website — company, product line-up, certificates, e-catalogue and inquiry.</p>
+          <span class="go">dukin.com
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <a class="link-card reveal" href="https://classkin.co.kr" target="_blank" rel="noopener">
+          <span class="tag">Brand</span>
+          <h3>classkin.co.kr</h3>
+          <p class="ko">의료의 기준을 스킨케어로 옮긴 브랜드, CLASSKIN. 1974년부터 이어온 덕인의 정밀함이 바탕입니다.</p>
+          <p class="en">CLASSKIN — skincare built on medical standards, grounded in Duk-In’s precision since 1974.</p>
+          <span class="go">classkin.co.kr
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <a class="link-card highlight reveal" href="../business/index.html">
+          <span class="tag ko">업무용</span><span class="tag en">Business</span>
+          <h3 class="ko">회사 업무용 페이지</h3>
+          <h3 class="en">Business page</h3>
+          <p class="ko">해외 바이어·파트너를 위한 (주)⁠덕인 소개, 사업분야, 인증과 오시는 길.</p>
+          <p class="en">Duk-In for overseas buyers and partners — business, certifications and locations.</p>
+          <span class="go">
+            <span class="ko">바로가기</span><span class="en">Open</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-label ko">연락처</div>
+        <div class="sec-label en">Contact</div>
+        <div>
+          <h2 class="sec-title ko">협업과 문의는 언제든.</h2>
+          <h2 class="sec-title en">Open to partnerships and inquiries.</h2>
+        </div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <div class="tag ko">서울 사무소</div><div class="tag en">Seoul office</div>
+          <h3 class="ko">서울 서초구 주흥길 12</h3>
+          <h3 class="en">12 Juheung-gil, Seocho-gu, Seoul</h3>
+          <p class="ko">환희빌딩 4층 (반포동) · 우편번호 06542<br>대표전화 <a class="inline" href="tel:+8227372311">02-737-2311</a><br>이메일 <a class="inline" href="mailto:tony@dukin.com">tony@dukin.com</a></p>
+          <p class="en">Hwanhee Bldg. 4F, Banpo-dong, Seoul 06542, Korea<br>Tel <a class="inline" href="tel:+8227372311">+82-2-737-2311</a><br>Email <a class="inline" href="mailto:tony@dukin.com">tony@dukin.com</a></p>
+        </div>
+        <div class="contact-card reveal">
+          <div class="tag ko">화성 공장</div><div class="tag en">Hwaseong plant</div>
+          <h3 class="ko">경기 화성시 서신면 송교리 134</h3>
+          <h3 class="en">134 Songgyo-ri, Seosin-myeon, Hwaseong</h3>
+          <p class="ko">화남공단로 134 (화남지방산업단지 3-8) · 우편번호 18553<br>석고붕대·합성캐스트·부목 생산</p>
+          <p class="en">134 Hwanamgongdan-ro, Hwanam Industrial Complex 3-8, Hwaseong 18553, Korea<br>Plaster, cast and splint production</p>
+        </div>
+      </div>
+      <div class="contact-cta reveal">
+        <a class="btn btn-dark" href="mailto:tony@dukin.com">
+          <span class="ko">이메일 보내기</span><span class="en">Send an email</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16v10H4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m4 8 8 5 8-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-line" href="tel:+8227372311">
+          <span class="ko">전화 걸기</span><span class="en">Call the office</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="../assets/dukin-logo-white.png" alt="DUK-IN">
+        <p class="ko">안영원 · (주)⁠덕인 대표이사<br>정형외과 고정재의 50년, 그리고 2040.</p>
+        <p class="en">Tony Ahn · CEO, Duk-In Co., Ltd.<br>Fifty years of orthopedic fixation — and 2040.</p>
+      </div>
+      <nav class="footer-nav" aria-label="바닥글 메뉴">
+        <a href="#about"><span class="ko">소개</span><span class="en">About</span></a>
+        <a href="#vision">2040</a>
+        <a href="#career"><span class="ko">경력</span><span class="en">Career</span></a>
+        <a href="../business/index.html"><span class="ko">업무용 페이지</span><span class="en">Business</span></a>
+        <a href="http://www.dukin.com" target="_blank" rel="noopener">dukin.com</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 안영원 · (주)⁠덕인 Duk-In Co., Ltd.</span>
+      <span class="ko">개인 프로필 페이지 · 시안</span><span class="en">Personal profile · design draft</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('[data-setlang]');
+  function setLang(l){
+    root.setAttribute('data-lang', l);
+    root.setAttribute('lang', l);
+    buttons.forEach(function(b){
+      var on = b.getAttribute('data-setlang') === l;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('lang', l); } catch(e){}
+  }
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){ setLang(b.getAttribute('data-setlang')); });
+  });
+  var saved = 'ko';
+  try { saved = localStorage.getItem('lang') || 'ko'; } catch(e){}
+  setLang(saved);
+
+  var header = document.getElementById('siteHeader');
+  function onScroll(){
+    if (window.scrollY > 8) header.classList.add('scrolled');
+    else header.classList.remove('scrolled');
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {rootMargin:'40px 0px -60px 0px', threshold:0.01});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
